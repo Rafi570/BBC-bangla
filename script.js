@@ -145,7 +145,6 @@ const id = e.target.parentNode.id;
 
 const showDetailsNews = (article) => {
     newsDetailsModal.showModal()
-
     modalContainer.innerHTML = `
             <h1>${article.title}</h1>
             <img src="${article.images[0].url}"/>
